@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YA Connect • Téléchargement officiel (YA Consulting)</title>
+    <style>
+        :root {
+            --primary: #0066FF;
+            --navy: #0B192C;
+            --green: #188A68;
+            --bg: #EDF2FB;
+            --card-bg: #FFFFFF;
+            --text: #172B42;
+            --gray: #6B778C;
+        }
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+        }
+        body {
+            background-color: var(--bg);
+            color: var(--text);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+        .container {
+            background: var(--card-bg);
+            max-width: 480px;
+            width: 100%;
+            border-radius: 24px;
+            box-shadow: 0 10px 30px rgba(11, 25, 44, 0.08);
+            padding: 32px;
+            text-align: center;
+        }
+        .logo-area {
+            margin-bottom: 20px;
+        }
+        .badge {
+            background: rgba(0, 102, 255, 0.1);
+            color: var(--primary);
+            padding: 6px 14px;
+            border-radius: 50px;
+            font-size: 13px;
+            font-weight: 700;
+            display: inline-block;
+            margin-bottom: 12px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+        h1 {
+            font-size: 28px;
+            color: var(--navy);
+            margin-bottom: 8px;
+            font-weight: 800;
+        }
+        .subtitle {
+            color: var(--gray);
+            font-size: 15px;
+            margin-bottom: 24px;
+            line-height: 1.5;
+        }
+        .features {
+            text-align: left;
+            background: #F8FAFC;
+            border-radius: 16px;
+            padding: 16px;
+            margin-bottom: 24px;
+        }
+        .feature-item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 10px;
+            font-size: 14px;
+            color: var(--navy);
+            font-weight: 600;
+        }
+        .feature-item:last-child {
+            margin-bottom: 0;
+        }
+        .feature-icon {
+            margin-right: 10px;
+            font-size: 16px;
+        }
+        .btn-download {
+            background: var(--primary);
+            color: white;
+            text-decoration: none;
+            display: block;
+            width: 100%;
+            padding: 16px;
+            border-radius: 16px;
+            font-size: 16px;
+            font-weight: 700;
+            box-shadow: 0 4px 14px rgba(0, 102, 255, 0.3);
+            transition: all 0.2s ease;
+            margin-bottom: 20px;
+        }
+        .btn-download:hover {
+            background: #0052cc;
+            transform: translateY(-2px);
+        }
+        .apk-info {
+            font-size: 13px;
+            color: var(--gray);
+            margin-bottom: 24px;
+        }
+        .qr-section {
+            border-top: 1px solid #E2E8F0;
+            padding-top: 20px;
+        }
+        .qr-section p {
+            font-size: 13px;
+            color: var(--gray);
+            margin-bottom: 12px;
+        }
+        .qr-placeholder {
+            width: 160px;
+            height: 160px;
+            margin: 0 auto;
+            background: white;
+            border: 2px dashed #CBD5E1;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 12px;
+            color: var(--gray);
+            padding: 8px;
+        }
+        .footer {
+            margin-top: 24px;
+            font-size: 12px;
+            color: var(--gray);
+            border-top: 1px solid #E2E8F0;
+            padding-top: 16px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="logo-area">
+            <span class="badge">YA Consulting</span>
+            <h1>YA Connect</h1>
+            <p class="subtitle">Messagerie Radio Mesh P2P décentralisée & Cloud Internet sécurisée (E2EE)</p>
+        </div>
+
+        <div class="features">
+            <div class="feature-item"><span class="feature-icon">📶</span> Fonctionne sans Internet (Bluetooth / Wi-Fi Mesh)</div>
+            <div class="feature-item"><span class="feature-icon">☁️</span> Mode hybride longue distance (Firebase Cloud)</div>
+            <div class="feature-item"><span class="feature-icon">🔒</span> Chiffrement de bout en bout (AES-256 + ECDSA)</div>
+            <div class="feature-item"><span class="feature-icon">📷</span> Photos & Notes vocales intégrées</div>
+        </div>
+
+        <a href="https://github.com/romaricassi08-code/YA-Connect-Radio-Mesh/releases/download/v1.0.0/ya-connect-release.apk" class="btn-download" id="downloadBtn">
+            ⬇️ Télécharger l'APK officiel
+        </a>
+
+        <div class="apk-info">
+            Version v1.0.0 • Android 8.0+ (API 26+) • ~15 Mo
+        </div>
+
+        <div class="qr-section">
+            <p>Scannez pour installer sur un autre téléphone :</p>
+            <!-- QR Code généré pointant vers la release GitHub -->
+            <img src="https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=https://github.com/romaricassi08-code/YA-Connect-Radio-Mesh/releases/download/v1.0.0/ya-connect-release.apk" alt="QR Code de téléchargement YA Connect" style="border-radius: 12px; border: 1px solid #E2E8F0; padding: 4px; background: white;">
+        </div>
+
+        <div class="footer">
+            © 2025 YA CONSULTING • Tous droits réservés
+        </div>
+    </div>
+</body>
+</html>
