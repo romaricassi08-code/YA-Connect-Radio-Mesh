@@ -1,0 +1,28 @@
+name: YAConnectIOS
+options:
+  bundleIdPrefix: com.yaconnect.app
+  deploymentTarget:
+    iOS: "15.0"
+
+packages:
+  NearbyConnections:
+    url: https://github.com/google/nearby.git
+    revision: v0.0.1-ios
+
+targets:
+  YAConnectIOS:
+    type: application
+    platform: iOS
+    sources:
+      - Sources
+    dependencies:
+      - package: NearbyConnections
+        product: NearbyConnections
+    info:
+      path: Config/Info.plist
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.yaconnect.app.ios
+        SWIFT_VERSION: "5.9"
+        IPHONEOS_DEPLOYMENT_TARGET: "15.0"
+        GENERATE_INFOPLIST_FILE: NO
