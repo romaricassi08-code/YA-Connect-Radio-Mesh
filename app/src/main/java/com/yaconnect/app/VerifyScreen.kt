@@ -166,12 +166,12 @@ fun VerifyScreen(
                     Text("Présentez ce QR Code à votre correspondant pour certifier votre clé publique d'identité.", style = MaterialTheme.typography.bodySmall, color = Color.Gray)
                 }
 
-                // VÉRITABLE QR CODE GÉNÉRÉ ET AFFICHÉ
+                // VÉRITABLE QR CODE GÉNÉRÉ ET AFFICHÉ (Agrandit à 260dp)
                 Image(
                     bitmap = qrBitmap.asImageBitmap(),
                     contentDescription = "QR Code",
                     modifier = Modifier
-                        .size(220.dp)
+                        .size(260.dp)
                         .clip(RoundedCornerShape(12.dp))
                         .background(Color.White)
                         .padding(8.dp),
